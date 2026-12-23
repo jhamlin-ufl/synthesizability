@@ -1,6 +1,6 @@
 # Sc2Pd5Au
 
-Table 1 row 16, candidate list A. Discussed in the Supplement, Sec. S7, under Sc2Pd5Au.
+Table 1 row 13, candidate list A. Discussed in the Supplement, Sec. S8, under Sc2Pd5Au.
 
 Outcome: L1_2 Sc(Pd,Au)3; Pbam Pd/Au order absent in range
 

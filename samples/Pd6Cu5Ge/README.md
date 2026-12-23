@@ -1,6 +1,6 @@
 # Pd6Cu5Ge
 
-Table 1 row 31, candidate list A. Discussed in the Supplement, Sec. S7, under Pd6Cu5Ge.
+Table 1 row 32, candidate list A. Discussed in the Supplement, Sec. S8, under Pd6Cu5Ge.
 
 Outcome: Not Cmmm; B2-type cut face, broad fcc after grinding; unresolved
 

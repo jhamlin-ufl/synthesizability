@@ -1,6 +1,6 @@
 # GdPt2Ge
 
-Table 1 row 3, candidate list B. Discussed in the Supplement, Sec. S7, under GdPt2Ge.
+Table 1 row 3, candidate list B. Discussed in the Supplement, Sec. S8, under GdPt2Ge.
 
 Outcome: YPd2Si-type Pnma (lowest in Alexandria), 94 wt% after anneal, small oxide fraction; OQMD Cmcm structure absent; new compound
 

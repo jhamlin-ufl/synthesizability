@@ -1,6 +1,6 @@
 # YSnCu
 
-Table 1 row 5, candidate list C. Discussed in the Supplement, Sec. S7, under YSnCu.
+Table 1 row 5, candidate list C. Discussed in the Supplement, Sec. S8, under YSnCu.
 
 Outcome: On-hull LiGaGe-type YSnCu formed; previously known compound
 

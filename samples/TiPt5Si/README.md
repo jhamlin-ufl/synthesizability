@@ -1,6 +1,6 @@
 # TiPt5Si
 
-Table 1 row 4, candidate list B. Discussed in the Supplement, Sec. S7, under TiPt5Si.
+Table 1 row 4, candidate list B. Discussed in the Supplement, Sec. S8, under TiPt5Si.
 
 Outcome: On-hull TiPt5Si, 91 wt% after anneal; new compound
 

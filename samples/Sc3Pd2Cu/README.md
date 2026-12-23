@@ -1,6 +1,6 @@
 # Sc3Pd2Cu
 
-Table 1 row 13, candidate list A. Discussed in the Supplement, Sec. S7, under Sc3Pd2Cu.
+Table 1 row 11, candidate list A. Discussed in the Supplement, Sec. S8, under Sc3Pd2Cu.
 
 Outcome: B2 Sc(Cu,Pd) after anneal, Sc ordered; Cu/Pd layer order of the on-hull structure absent
 

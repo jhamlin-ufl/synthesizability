@@ -1,0 +1,1149 @@
+{
+ "record": {
+  "zero": 0.0016289631099786184,
+  "instprm": "siemens_d500.instprm",
+  "inst": {
+   "U": 42.21095415256811,
+   "V": -69.01458409515877,
+   "W": 47.28319040828642,
+   "X": 1.8404298430779114,
+   "Y": -1.3837330897913103
+  },
+  "mix": [
+   1.0,
+   1.0
+  ],
+  "main": "Gd0.5Fe3Ge3_YCo6Ge6_oqmd1791584half",
+  "space": "samples/Gd2Fe3Ge5/fits/0554_annealed_main/start",
+  "md_axis": null,
+  "partner_occ": null,
+  "S": null,
+  "two_mu_t": 0.6447472369129821,
+  "scan": "0554_HM_Gd2Fe3Ge5_annealed.txt",
+  "occ": "pred",
+  "md": false,
+  "uiso_held": null,
+  "uiso_max": 0.04,
+  "partners": [
+   "GdFe0.37Ge2_CeNiSi2_Jemmali2010",
+   "GdFe2Ge2_oqmd_18402",
+   "Gd2O3_cod_2106881",
+   "Fe3.33Ge2_cod_1529036"
+  ],
+  "partner_scales": [
+   "1.0031/0.9996/1.0064",
+   "1.0001/1.0001/1.0197",
+   "1/1/1",
+   "1.0085/1.0085/1.0092"
+  ],
+  "wR": 9.125798979264758,
+  "gof": 1.9437477474357991,
+  "x_al": null,
+  "lines": {},
+  "state": {
+   "wt": [
+    0.4552,
+    0.4098,
+    0.0653,
+    0.0431,
+    0.0265
+   ],
+   "cells": [
+    {
+     "length_a": 5.12631,
+     "length_b": 5.12631,
+     "length_c": 4.07176
+    },
+    {
+     "length_a": 4.16322,
+     "length_b": 16.05598,
+     "length_c": 4.04515
+    },
+    {
+     "length_a": 3.98942,
+     "length_b": 3.98942,
+     "length_c": 10.44432
+    },
+    {
+     "length_a": 10.80263,
+     "length_b": 10.80263,
+     "length_c": 10.80263
+    },
+    {
+     "length_a": 4.05518,
+     "length_b": 4.05518,
+     "length_c": 5.07325
+    }
+   ],
+   "shift": 0.0,
+   "size": 1.0,
+   "mustrain": 3737.929606820759,
+   "md": null,
+   "atoms": {
+    "Gd": {
+     "occ": 0.5,
+     "uiso": 0.005
+    },
+    "Fe": {
+     "occ": 1.0,
+     "uiso": 0.005
+    },
+    "Ge1": {
+     "occ": 1.0,
+     "uiso": 0.005
+    },
+    "Ge2": {
+     "occ": 0.5,
+     "uiso": 0.005
+    }
+   },
+   "cell_ok": true
+  }
+ },
+ "limits": [
+  10.0,
+  149.98
+ ],
+ "stages": [
+  {
+   "stage": "scale + background (8 Chebyshev)",
+   "wR": 44.472,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.0532,
+     0.1483,
+     0.095,
+     0.6655,
+     0.038
+    ],
+    "cells": [
+     {
+      "length_a": 5.12366,
+      "length_b": 5.12366,
+      "length_c": 4.07756
+     },
+     {
+      "length_a": 4.16367,
+      "length_b": 16.05448,
+      "length_c": 4.04965
+     },
+     {
+      "length_a": 3.98659,
+      "length_b": 3.98659,
+      "length_c": 10.44941
+     },
+     {
+      "length_a": 10.79,
+      "length_b": 10.79,
+      "length_c": 10.79
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "partner phase fractions",
+   "wR": 40.378,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cells": [
+     {
+      "length_a": 5.12366,
+      "length_b": 5.12366,
+      "length_c": 4.07756
+     },
+     {
+      "length_a": 4.16367,
+      "length_b": 16.05448,
+      "length_c": 4.04965
+     },
+     {
+      "length_a": 3.98659,
+      "length_b": 3.98659,
+      "length_c": 10.44941
+     },
+     {
+      "length_a": 10.79,
+      "length_b": 10.79,
+      "length_c": 10.79
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "main cell + displacement (Shift/Zero)",
+   "wR": 18.226,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.4382,
+     0.4201,
+     0.0683,
+     0.0397,
+     0.0337
+    ],
+    "cells": [
+     {
+      "length_a": 5.12636,
+      "length_b": 5.12636,
+      "length_c": 4.07204
+     },
+     {
+      "length_a": 4.16367,
+      "length_b": 16.05448,
+      "length_c": 4.04965
+     },
+     {
+      "length_a": 3.98659,
+      "length_b": 3.98659,
+      "length_c": 10.44941
+     },
+     {
+      "length_a": 10.79,
+      "length_b": 10.79,
+      "length_c": 10.79
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "GdFe0.37Ge2_CeNiSi2_Jemmali2010 cell",
+   "wR": 17.499,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.4376,
+     0.4179,
+     0.068,
+     0.0391,
+     0.0374
+    ],
+    "cells": [
+     {
+      "length_a": 5.12635,
+      "length_b": 5.12635,
+      "length_c": 4.07161
+     },
+     {
+      "length_a": 4.16322,
+      "length_b": 16.05598,
+      "length_c": 4.04515
+     },
+     {
+      "length_a": 3.98659,
+      "length_b": 3.98659,
+      "length_c": 10.44941
+     },
+     {
+      "length_a": 10.79,
+      "length_b": 10.79,
+      "length_c": 10.79
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "GdFe2Ge2_oqmd_18402 cell",
+   "wR": 17.429,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.4368,
+     0.4176,
+     0.0691,
+     0.0391,
+     0.0374
+    ],
+    "cells": [
+     {
+      "length_a": 5.12632,
+      "length_b": 5.12632,
+      "length_c": 4.07161
+     },
+     {
+      "length_a": 4.16322,
+      "length_b": 16.05598,
+      "length_c": 4.04515
+     },
+     {
+      "length_a": 3.98942,
+      "length_b": 3.98942,
+      "length_c": 10.44432
+     },
+     {
+      "length_a": 10.79,
+      "length_b": 10.79,
+      "length_c": 10.79
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "Gd2O3_cod_2106881 cell",
+   "wR": 17.165,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.4351,
+     0.4157,
+     0.0686,
+     0.0431,
+     0.0375
+    ],
+    "cells": [
+     {
+      "length_a": 5.12634,
+      "length_b": 5.12634,
+      "length_c": 4.0716
+     },
+     {
+      "length_a": 4.16322,
+      "length_b": 16.05598,
+      "length_c": 4.04515
+     },
+     {
+      "length_a": 3.98942,
+      "length_b": 3.98942,
+      "length_c": 10.44432
+     },
+     {
+      "length_a": 10.80263,
+      "length_b": 10.80263,
+      "length_c": 10.80263
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "Fe3.33Ge2_cod_1529036 cell",
+   "wR": 17.168,
+   "kept": false,
+   "note": "no gain over 17.17",
+   "state": {
+    "wt": [
+     0.4351,
+     0.4157,
+     0.0686,
+     0.0432,
+     0.0374
+    ],
+    "cells": [
+     {
+      "length_a": 5.12634,
+      "length_b": 5.12634,
+      "length_c": 4.0716
+     },
+     {
+      "length_a": 4.16322,
+      "length_b": 16.05598,
+      "length_c": 4.04515
+     },
+     {
+      "length_a": 3.98942,
+      "length_b": 3.98942,
+      "length_c": 10.44432
+     },
+     {
+      "length_a": 10.80263,
+      "length_b": 10.80263,
+      "length_c": 10.80263
+     },
+     {
+      "length_a": 4.05469,
+      "length_b": 4.05469,
+      "length_c": 5.07323
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "main isotropic microstrain",
+   "wR": 14.747,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.5039,
+     0.3629,
+     0.0619,
+     0.0394,
+     0.0318
+    ],
+    "cells": [
+     {
+      "length_a": 5.1265,
+      "length_b": 5.1265,
+      "length_c": 4.07173
+     },
+     {
+      "length_a": 4.16322,
+      "length_b": 16.05598,
+      "length_c": 4.04515
+     },
+     {
+      "length_a": 3.98942,
+      "length_b": 3.98942,
+      "length_c": 10.44432
+     },
+     {
+      "length_a": 10.80263,
+      "length_b": 10.80263,
+      "length_c": 10.80263
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 4364.767487700121,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "main isotropic size",
+   "wR": 14.705,
+   "kept": false,
+   "note": "no gain over 14.75",
+   "state": {
+    "wt": [
+     0.504,
+     0.3629,
+     0.0619,
+     0.0394,
+     0.0318
+    ],
+    "cells": [
+     {
+      "length_a": 5.12649,
+      "length_b": 5.12649,
+      "length_c": 4.0717
+     },
+     {
+      "length_a": 4.16322,
+      "length_b": 16.05598,
+      "length_c": 4.04515
+     },
+     {
+      "length_a": 3.98942,
+      "length_b": 3.98942,
+      "length_c": 10.44432
+     },
+     {
+      "length_a": 10.80263,
+      "length_b": 10.80263,
+      "length_c": 10.80263
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 5.0,
+    "mustrain": 4627.712647974578,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "GdFe0.37Ge2_CeNiSi2_Jemmali2010 microstrain",
+   "wR": 11.693,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.4441,
+     0.4386,
+     0.0555,
+     0.0361,
+     0.0257
+    ],
+    "cells": [
+     {
+      "length_a": 5.12643,
+      "length_b": 5.12643,
+      "length_c": 4.07183
+     },
+     {
+      "length_a": 4.16322,
+      "length_b": 16.05598,
+      "length_c": 4.04515
+     },
+     {
+      "length_a": 3.98942,
+      "length_b": 3.98942,
+      "length_c": 10.44432
+     },
+     {
+      "length_a": 10.80263,
+      "length_b": 10.80263,
+      "length_c": 10.80263
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 4291.139513226192,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "GdFe2Ge2_oqmd_18402 microstrain",
+   "wR": 11.457,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.4383,
+     0.4294,
+     0.0707,
+     0.0358,
+     0.0259
+    ],
+    "cells": [
+     {
+      "length_a": 5.12645,
+      "length_b": 5.12645,
+      "length_c": 4.0718
+     },
+     {
+      "length_a": 4.16322,
+      "length_b": 16.05598,
+      "length_c": 4.04515
+     },
+     {
+      "length_a": 3.98942,
+      "length_b": 3.98942,
+      "length_c": 10.44432
+     },
+     {
+      "length_a": 10.80263,
+      "length_b": 10.80263,
+      "length_c": 10.80263
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 4257.753007073484,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "Gd2O3_cod_2106881 microstrain",
+   "wR": 11.145,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.4335,
+     0.4226,
+     0.0708,
+     0.0471,
+     0.026
+    ],
+    "cells": [
+     {
+      "length_a": 5.12647,
+      "length_b": 5.12647,
+      "length_c": 4.07178
+     },
+     {
+      "length_a": 4.16322,
+      "length_b": 16.05598,
+      "length_c": 4.04515
+     },
+     {
+      "length_a": 3.98942,
+      "length_b": 3.98942,
+      "length_c": 10.44432
+     },
+     {
+      "length_a": 10.80263,
+      "length_b": 10.80263,
+      "length_c": 10.80263
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 4303.374267557242,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "thin-layer correction (SurfRoughB = 2 mu t)",
+   "wR": 9.465,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.4555,
+     0.406,
+     0.0678,
+     0.0434,
+     0.0272
+    ],
+    "cells": [
+     {
+      "length_a": 5.12631,
+      "length_b": 5.12631,
+      "length_c": 4.07177
+     },
+     {
+      "length_a": 4.16322,
+      "length_b": 16.05598,
+      "length_c": 4.04515
+     },
+     {
+      "length_a": 3.98942,
+      "length_b": 3.98942,
+      "length_c": 10.44432
+     },
+     {
+      "length_a": 10.80263,
+      "length_b": 10.80263,
+      "length_c": 10.80263
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 3829.40711737472,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "one Uiso, main phase",
+   "wR": 9.489,
+   "kept": false,
+   "note": "no gain over 9.47",
+   "state": {
+    "wt": [
+     0.4593,
+     0.4032,
+     0.0674,
+     0.0432,
+     0.0269
+    ],
+    "cells": [
+     {
+      "length_a": 5.12631,
+      "length_b": 5.12631,
+      "length_c": 4.07176
+     },
+     {
+      "length_a": 4.16322,
+      "length_b": 16.05598,
+      "length_c": 4.04515
+     },
+     {
+      "length_a": 3.98942,
+      "length_b": 3.98942,
+      "length_c": 10.44432
+     },
+     {
+      "length_a": 10.80263,
+      "length_b": 10.80263,
+      "length_c": 10.80263
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 3759.0853442618795,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.00718
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.00718
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.00718
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.00718
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "background 12 Chebyshev",
+   "wR": 9.126,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.4552,
+     0.4098,
+     0.0653,
+     0.0431,
+     0.0265
+    ],
+    "cells": [
+     {
+      "length_a": 5.12631,
+      "length_b": 5.12631,
+      "length_c": 4.07176
+     },
+     {
+      "length_a": 4.16322,
+      "length_b": 16.05598,
+      "length_c": 4.04515
+     },
+     {
+      "length_a": 3.98942,
+      "length_b": 3.98942,
+      "length_c": 10.44432
+     },
+     {
+      "length_a": 10.80263,
+      "length_b": 10.80263,
+      "length_c": 10.80263
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 3737.949419620713,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "final cycle, all kept parameters",
+   "wR": 9.126,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.4552,
+     0.4098,
+     0.0653,
+     0.0431,
+     0.0265
+    ],
+    "cells": [
+     {
+      "length_a": 5.12631,
+      "length_b": 5.12631,
+      "length_c": 4.07176
+     },
+     {
+      "length_a": 4.16322,
+      "length_b": 16.05598,
+      "length_c": 4.04515
+     },
+     {
+      "length_a": 3.98942,
+      "length_b": 3.98942,
+      "length_c": 10.44432
+     },
+     {
+      "length_a": 10.80263,
+      "length_b": 10.80263,
+      "length_c": 10.80263
+     },
+     {
+      "length_a": 4.05518,
+      "length_b": 4.05518,
+      "length_c": 5.07325
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 3737.929606820759,
+    "md": null,
+    "atoms": {
+     "Gd": {
+      "occ": 0.5,
+      "uiso": 0.005
+     },
+     "Fe": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge1": {
+      "occ": 1.0,
+      "uiso": 0.005
+     },
+     "Ge2": {
+      "occ": 0.5,
+      "uiso": 0.005
+     }
+    },
+    "cell_ok": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,580 @@
+{
+ "record": {
+  "zero": 0.0016289631099786184,
+  "instprm": "siemens_d500.instprm",
+  "inst": {
+   "U": 42.21095415256811,
+   "V": -69.01458409515877,
+   "W": 47.28319040828642,
+   "X": 1.8404298430779114,
+   "Y": -1.3837330897913103
+  },
+  "mix": [
+   1.0,
+   1.0
+  ],
+  "main": "TiPt3_L12_cod_1539263",
+  "space": "samples/Ti2Pt8Si/fits/0494_annealed_alt_second_fcc/start",
+  "md_axis": null,
+  "partner_occ": null,
+  "S": null,
+  "two_mu_t": null,
+  "scan": "0494_HM_Ti2SiPt8_annealed_ZB.txt",
+  "occ": "pred",
+  "md": false,
+  "uiso_held": null,
+  "uiso_max": 0.04,
+  "partners": [
+   "TiSiPt5_0493annealed_conv",
+   "Pt3Ti_A1_second_cod_1539263_dis"
+  ],
+  "partner_scales": [
+   "1/1/1",
+   "0.972/0.972/0.972"
+  ],
+  "wR": 19.15308111351677,
+  "gof": 5.408981154800559,
+  "x_al": null,
+  "lines": {},
+  "state": {
+   "wt": [
+    0.3535,
+    0.6374,
+    0.0092
+   ],
+   "cells": [
+    {
+     "length_a": 3.90424,
+     "length_b": 3.90424,
+     "length_c": 3.90424
+    },
+    {
+     "length_a": 3.92528,
+     "length_b": 3.92528,
+     "length_c": 6.81364
+    },
+    {
+     "length_a": 3.78788,
+     "length_b": 3.78788,
+     "length_c": 3.78788
+    }
+   ],
+   "shift": 0.0,
+   "size": 1.0,
+   "mustrain": 20790.20163616298,
+   "md": null,
+   "atoms": {
+    "Ti0": {
+     "occ": 1.0,
+     "uiso": 0.01
+    },
+    "Pt1": {
+     "occ": 1.0,
+     "uiso": 0.01
+    }
+   },
+   "cell_ok": true
+  }
+ },
+ "limits": [
+  10.0,
+  149.98
+ ],
+ "stages": [
+  {
+   "stage": "scale + background (8 Chebyshev)",
+   "wR": 56.428,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.2732,
+     0.4536,
+     0.2732
+    ],
+    "cells": [
+     {
+      "length_a": 3.897,
+      "length_b": 3.897,
+      "length_c": 3.897
+     },
+     {
+      "length_a": 3.92575,
+      "length_b": 3.92575,
+      "length_c": 6.81269
+     },
+     {
+      "length_a": 3.78788,
+      "length_b": 3.78788,
+      "length_c": 3.78788
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Ti0": {
+      "occ": 1.0,
+      "uiso": 0.01
+     },
+     "Pt1": {
+      "occ": 1.0,
+      "uiso": 0.01
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "partner phase fractions",
+   "wR": 43.252,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.2862,
+     0.7138,
+     0.0
+    ],
+    "cells": [
+     {
+      "length_a": 3.897,
+      "length_b": 3.897,
+      "length_c": 3.897
+     },
+     {
+      "length_a": 3.92575,
+      "length_b": 3.92575,
+      "length_c": 6.81269
+     },
+     {
+      "length_a": 3.78788,
+      "length_b": 3.78788,
+      "length_c": 3.78788
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Ti0": {
+      "occ": 1.0,
+      "uiso": 0.01
+     },
+     "Pt1": {
+      "occ": 1.0,
+      "uiso": 0.01
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "main cell + displacement (Shift/Zero)",
+   "wR": 42.309,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.2967,
+     0.6771,
+     0.0262
+    ],
+    "cells": [
+     {
+      "length_a": 3.90323,
+      "length_b": 3.90323,
+      "length_c": 3.90323
+     },
+     {
+      "length_a": 3.92575,
+      "length_b": 3.92575,
+      "length_c": 6.81269
+     },
+     {
+      "length_a": 3.78788,
+      "length_b": 3.78788,
+      "length_c": 3.78788
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Ti0": {
+      "occ": 1.0,
+      "uiso": 0.01
+     },
+     "Pt1": {
+      "occ": 1.0,
+      "uiso": 0.01
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "TiSiPt5_0493annealed_conv cell",
+   "wR": 42.224,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.296,
+     0.6778,
+     0.0262
+    ],
+    "cells": [
+     {
+      "length_a": 3.90381,
+      "length_b": 3.90381,
+      "length_c": 3.90381
+     },
+     {
+      "length_a": 3.92528,
+      "length_b": 3.92528,
+      "length_c": 6.81364
+     },
+     {
+      "length_a": 3.78788,
+      "length_b": 3.78788,
+      "length_c": 3.78788
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Ti0": {
+      "occ": 1.0,
+      "uiso": 0.01
+     },
+     "Pt1": {
+      "occ": 1.0,
+      "uiso": 0.01
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "Pt3Ti_A1_second_cod_1539263_dis cell",
+   "wR": 42.217,
+   "kept": false,
+   "note": "no gain over 42.22",
+   "state": {
+    "wt": [
+     0.296,
+     0.6778,
+     0.0262
+    ],
+    "cells": [
+     {
+      "length_a": 3.90394,
+      "length_b": 3.90394,
+      "length_c": 3.90394
+     },
+     {
+      "length_a": 3.92528,
+      "length_b": 3.92528,
+      "length_c": 6.81364
+     },
+     {
+      "length_a": 3.78741,
+      "length_b": 3.78741,
+      "length_c": 3.78741
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Ti0": {
+      "occ": 1.0,
+      "uiso": 0.01
+     },
+     "Pt1": {
+      "occ": 1.0,
+      "uiso": 0.01
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "main isotropic microstrain",
+   "wR": 33.468,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.6054,
+     0.3825,
+     0.012
+    ],
+    "cells": [
+     {
+      "length_a": 3.90544,
+      "length_b": 3.90544,
+      "length_c": 3.90544
+     },
+     {
+      "length_a": 3.92528,
+      "length_b": 3.92528,
+      "length_c": 6.81364
+     },
+     {
+      "length_a": 3.78788,
+      "length_b": 3.78788,
+      "length_c": 3.78788
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 24004.182544463434,
+    "md": null,
+    "atoms": {
+     "Ti0": {
+      "occ": 1.0,
+      "uiso": 0.01
+     },
+     "Pt1": {
+      "occ": 1.0,
+      "uiso": 0.01
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "main isotropic size",
+   "wR": 33.46,
+   "kept": false,
+   "note": "no gain over 33.47",
+   "state": {
+    "wt": [
+     0.6057,
+     0.3824,
+     0.0119
+    ],
+    "cells": [
+     {
+      "length_a": 3.90535,
+      "length_b": 3.90535,
+      "length_c": 3.90535
+     },
+     {
+      "length_a": 3.92528,
+      "length_b": 3.92528,
+      "length_c": 6.81364
+     },
+     {
+      "length_a": 3.78788,
+      "length_b": 3.78788,
+      "length_c": 3.78788
+     }
+    ],
+    "shift": 0.0,
+    "size": 0.3373152496417261,
+    "mustrain": 23697.39518038382,
+    "md": null,
+    "atoms": {
+     "Ti0": {
+      "occ": 1.0,
+      "uiso": 0.01
+     },
+     "Pt1": {
+      "occ": 1.0,
+      "uiso": 0.01
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "TiSiPt5_0493annealed_conv microstrain",
+   "wR": 19.816,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.3557,
+     0.6346,
+     0.0098
+    ],
+    "cells": [
+     {
+      "length_a": 3.90436,
+      "length_b": 3.90436,
+      "length_c": 3.90436
+     },
+     {
+      "length_a": 3.92528,
+      "length_b": 3.92528,
+      "length_c": 6.81364
+     },
+     {
+      "length_a": 3.78788,
+      "length_b": 3.78788,
+      "length_c": 3.78788
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 21462.914693957027,
+    "md": null,
+    "atoms": {
+     "Ti0": {
+      "occ": 1.0,
+      "uiso": 0.01
+     },
+     "Pt1": {
+      "occ": 1.0,
+      "uiso": 0.01
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "one Uiso, main phase",
+   "wR": 19.803,
+   "kept": false,
+   "note": "no gain over 19.82",
+   "state": {
+    "wt": [
+     0.3508,
+     0.6395,
+     0.0098
+    ],
+    "cells": [
+     {
+      "length_a": 3.90427,
+      "length_b": 3.90427,
+      "length_c": 3.90427
+     },
+     {
+      "length_a": 3.92528,
+      "length_b": 3.92528,
+      "length_c": 6.81364
+     },
+     {
+      "length_a": 3.78788,
+      "length_b": 3.78788,
+      "length_c": 3.78788
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 21560.305523177092,
+    "md": null,
+    "atoms": {
+     "Ti0": {
+      "occ": 1.0,
+      "uiso": 0.00829
+     },
+     "Pt1": {
+      "occ": 1.0,
+      "uiso": 0.00829
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "background 12 Chebyshev",
+   "wR": 19.155,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.3535,
+     0.6373,
+     0.0092
+    ],
+    "cells": [
+     {
+      "length_a": 3.90427,
+      "length_b": 3.90427,
+      "length_c": 3.90427
+     },
+     {
+      "length_a": 3.92528,
+      "length_b": 3.92528,
+      "length_c": 6.81364
+     },
+     {
+      "length_a": 3.78788,
+      "length_b": 3.78788,
+      "length_c": 3.78788
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 20797.546694370176,
+    "md": null,
+    "atoms": {
+     "Ti0": {
+      "occ": 1.0,
+      "uiso": 0.01
+     },
+     "Pt1": {
+      "occ": 1.0,
+      "uiso": 0.01
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "final cycle, all kept parameters",
+   "wR": 19.153,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.3535,
+     0.6374,
+     0.0092
+    ],
+    "cells": [
+     {
+      "length_a": 3.90424,
+      "length_b": 3.90424,
+      "length_c": 3.90424
+     },
+     {
+      "length_a": 3.92528,
+      "length_b": 3.92528,
+      "length_c": 6.81364
+     },
+     {
+      "length_a": 3.78788,
+      "length_b": 3.78788,
+      "length_c": 3.78788
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 20790.20163616298,
+    "md": null,
+    "atoms": {
+     "Ti0": {
+      "occ": 1.0,
+      "uiso": 0.01
+     },
+     "Pt1": {
+      "occ": 1.0,
+      "uiso": 0.01
+     }
+    },
+    "cell_ok": true
+   }
+  }
+ ]
+}

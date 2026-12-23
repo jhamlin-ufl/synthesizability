@@ -1,6 +1,6 @@
 # NbNi2B2
 
-Table 1 row 26, candidate list C. Discussed in the Supplement, Sec. S7, under NbNi2B2.
+Table 1 row 27, candidate list C. Discussed in the Supplement, Sec. S8, under NbNi2B2.
 
 Outcome: Multiphase: Ni3B, NbB2, tau-boride Nb2Ni21B6; on-hull structure absent
 

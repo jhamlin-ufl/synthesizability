@@ -9,7 +9,7 @@ Paths in these tables are relative to the repository root.
 | `table_row` | row in Table 1 |
 | `formula` | formula as printed in the paper; also the folder name in `samples/` |
 | `list` | candidate list A, B or C (`lists/README.md`) |
-| `category`, `category_name` | XRD outcome: 1 On-hull structure; 2 Above-hull polymorph; 3 Disordered parent of on-hull structure; 4 Other solid solution; 5 Multiphase, on-hull structure not formed; 6 On-hull structure did not form but structure(s) unresolved |
+| `category`, `category_name` | XRD outcome: 1 On-hull structure; 2 Above-hull polymorph; 3 Disordered parent of on-hull structure; 4 Other solid solution; 5 Multiphase, on-hull structure not formed; 6 On-hull structure did not form but structure(s) unresolved. The three category 3 targets for which XRD cannot exclude category 1 (`one_or_three` in `outcomes.csv`) are named and printed as a group of their own, "On-hull structure or disordered parent (not distinguishable by XRD)" |
 | `alt_category` | a second category the data cannot exclude (split marker in Fig. 2) |
 | `confidence` | firm, probable or tentative |
 | `reported` | `yes` structure reported before at this composition; `composition` composition reported without a structure; `series` ordered member of a reported series whose known member is partly disordered; `no` |
@@ -56,8 +56,8 @@ Paths in these tables are relative to the repository root.
 | `note` | caveats |
 
 Mounts: scans with `_ZB` in the name are powder on a zero-background Si plate. All PANalytical
-scans are of bulk pieces (0474, 0478 and 0465 cut faces, 0477 an uncut face). 0492 was scanned as
-a bulk chunk on the Siemens. For the other Siemens scans the mount was not recorded. They are
+scans are of bulk pieces (0474, 0478 and 0465 cut faces, 0477 an uncut face). The as-cast scan of 0492 is of a
+bulk chunk on the Siemens. 0554_HM_Gd2Fe3Ge5_annealed.txt is also on a zero-background plate. For the other Siemens scans the mount was not recorded. They are
 taken to be powder fixed with grease on a PMMA slide, the other mount given in the Methods.
 
 ## `si_fits.csv`: one row per fit shown in the Supplement
@@ -66,7 +66,7 @@ taken to be powder fixed with grease on a PMMA slide, the other mount given in t
 |---|---|
 | `table_row`, `formula` | Table 1 row and formula |
 | `sample` | button whose scan was fitted |
-| `role` | `FoR` main fit; `C1`, `C2` contrast models; `ascast` the as-cast scan of an annealed target |
+| `role` | `FoR` main fit; `C1`, `C2`, `C3` contrast models; `ascast` the as-cast scan of an annealed target; `FoR_ascast`, `C1_ascast` best fit and contrast for the separate as-cast figures of Ti2Pt8Ge and Ti2Pt8Si |
 | `label` | model name in the figure legend |
 | `fit_dir` | the fit folder |
 | `target_phase` | phase drawn in green (a key of `ticks.json`); blank if no phase is at the target composition |

@@ -1,6 +1,6 @@
 # ScPd5Au2
 
-Table 1 row 14, candidate list A. Discussed in the Supplement, Sec. S7, under ScPd5Au2.
+Table 1 row 12, candidate list A. Discussed in the Supplement, Sec. S8, under ScPd5Au2.
 
 Outcome: fcc (Sc,Pd,Au) solution; Pbam order absent in range; bulk scan
 

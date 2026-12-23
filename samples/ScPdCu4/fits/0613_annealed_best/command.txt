@@ -1,0 +1,2 @@
+# Command that produced this fit (run from the repository root; GSAS-II must be importable, see workflow/README.md).
+uv run python workflow/scripts/refine.py --scan samples/ScPdCu4/buttons/0613/0613_HM_ScCu4Pd_annealed_ZB.txt --space samples/ScPdCu4/fits/0613_annealed_best/start --occ pred --uiso-max 0.04 --limits 10 149.98 --hold-shift --strict-final --accept-bound --thin --main-key Cu_cod_7101269 --partners ScCu4Pd_proto_hcp_A3 ScPd_cod_1523179 --partner-scales 1.0164/1.0164/0.9888 0.9976/0.9976/0.9976 --out results/refits/0613_annealed_best

@@ -32,7 +32,7 @@ how to rerun a fit.
 
 ```bash
 uv sync
-uv run snakemake -c1              # Table 1, Tables S1 and S2, Figs. 1 and 2
+uv run snakemake -c1              # Table 1, Tables S1 and S3 to S5, Figs. 1 and 2
 uv run snakemake -c1 si_figures   # the Supplement's fit figures (needs pdfjam)
 ```
 

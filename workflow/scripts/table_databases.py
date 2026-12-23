@@ -22,7 +22,7 @@ from pymatgen.core import Composition, Structure
 from pymatgen.symmetry.analyzer import SpacegroupAnalyzer
 
 from synthesizability.formula import ordered
-from synthesizability.samples import CATEGORY_NAME, load_targets
+from synthesizability.samples import load_targets
 
 STRUCT = Path('databases/snapshot/structures')
 OUT_TEX = Path('results/tables/database_table.tex')
@@ -86,7 +86,7 @@ def main():
     rows = []
     for _, r in df.iterrows():
         pred = Structure.from_file(STRUCT / f'oqmd/{r.formula}_{r.oqmd_entry_id}.cif')
-        row = dict(row=r.row, sample_number=r.sample_number, formula=r.formula, category=r.category,
+        row = dict(row=r.row, sample_number=r.sample_number, formula=r.formula, category=r.category, group=r.group,
                    oqmd_hull_meV=r.oqmd_hull_meV, oqmd_spacegroup=spacegroup(pred),
                    mp_hull_meV=r.mp_hull_meV, alex_hull_meV=r.alex_pbe_hull_meV)
         for db, gs in (('mp', mp_ground_state(r.formula)), ('alex', alex_ground_state(alex, r.formula))):
@@ -113,10 +113,10 @@ def main():
              r'\cmidrule(lr){3-3}\cmidrule(lr){5-6}\cmidrule(lr){7-8}',
              r'\# & Formula & $\Delta H_{\mathrm{f}}-C$ & Structure & $\Delta H_{\mathrm{f}}-C$ & Same & $\Delta H_{\mathrm{f}}-C$ & Same \\',
              r'\midrule']
-    for cat, sub in out.groupby('category', sort=True):
-        if cat != out['category'].min():
+    for k, (group, sub) in enumerate(out.groupby('group', sort=False)):   # rows are in table order
+        if k:
             lines.append(r'\midrule')
-        lines.append(r'\multicolumn{8}{l}{\textit{' + CATEGORY_NAME[cat] + '}} \\\\')
+        lines.append(r'\multicolumn{8}{l}{\textit{' + group + '}} \\\\')
         for _, r in sub.iterrows():
             lines.append(f"{r['row']} & \\ch{{{ordered(r['formula'])}}} & {hull(r['oqmd_hull_meV'])} & "
                          f"{tex_sg(r['oqmd_spacegroup'])} & {hull(r['mp_hull_meV'])} & {same(r, 'mp')} & "

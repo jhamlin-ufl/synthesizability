@@ -1,6 +1,6 @@
 # La5Al3Co2
 
-Table 1 row 21, candidate list B. Discussed in the Supplement, Sec. S7, under La5Al3Co2.
+Table 1 row 21, candidate list B. Discussed in the Supplement, Sec. S8, under La5Al3Co2.
 
 Outcome: Known La4Co3Al3 majority; on-hull structure not identified, minority up to ~10 wt% not excluded
 

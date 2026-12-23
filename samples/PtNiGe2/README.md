@@ -1,6 +1,6 @@
 # PtNiGe2
 
-Table 1 row 17, candidate list B. Discussed in the Supplement, Sec. S7, under PtNiGe2.
+Table 1 row 14, candidate list B. Discussed in the Supplement, Sec. S8, under PtNiGe2.
 
 Outcome: MnP-type (Ni,Pt)Ge, parent of the on-hull structure, Ni/Pt order absent; pattern unresolved
 

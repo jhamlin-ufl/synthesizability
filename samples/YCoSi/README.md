@@ -1,6 +1,6 @@
 # YCoSi
 
-Table 1 row 7, candidate list C. Discussed in the Supplement, Sec. S7, under YCoSi.
+Table 1 row 7, candidate list C. Discussed in the Supplement, Sec. S8, under YCoSi.
 
 Outcome: Known Pnma polymorph (+32 meV/atom), 93 wt% after anneal; on-hull P4/nmm structure absent
 

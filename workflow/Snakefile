@@ -1,6 +1,6 @@
 # Pipeline of the paper. Run from the repository root (snakemake finds this file there):
 #
-#   snakemake -c1                # Table 1, Tables S1 and S2, Figs. 1 and 2 into results/
+#   snakemake -c1                # Table 1, Tables S1 and S3 to S5, Figs. 1 and 2 into results/
 #   snakemake -c1 si_figures     # the Supplement's fit figures (needs pdfjam)
 #   snakemake -c1 check          # compare the tables with the manuscript (PAPER_DIR)
 #   snakemake -c1 sample_readmes # rewrite samples/<formula>/README.md
@@ -86,6 +86,8 @@ SI_CSV = "tables/si_fits.csv"
 SI_ROWS = sorted({(int(r["table_row"]), r["formula"]) for r in csv.DictReader(open(SI_CSV))
                   if r["role"] in ("FoR", "C1", "C2") and r["fit_dir"]})
 SI_FIGS = [f"results/supplement/fig_S_{n:02d}_{f}.pdf" for n, f in SI_ROWS] + \
+          [f"results/supplement/fig_S_{int(r['table_row']):02d}_{r['formula']}_ascast.pdf"
+           for r in csv.DictReader(open(SI_CSV)) if r["role"] == "FoR_ascast"] + \
           ["results/supplement/fig_S_ascast_annealed.pdf"]
 SI_STICKS = sorted({r["sticks"] for r in csv.DictReader(open(SI_CSV)) if r["sticks"]})
 

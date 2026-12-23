@@ -5,7 +5,8 @@
   out: results/tables/sample_table.tex, results/tables/sample_phases_table.tex
 
 One row per target, grouped by outcome category and ordered within a category
-by decreasing P_disorder.  Both are complete RevTeX table* environments.
+by decreasing P_disorder.  Targets whose ordered and disordered structures XRD cannot
+tell apart have a group of their own.  Both are complete RevTeX table* environments.
 """
 import re
 import sys
@@ -15,13 +16,14 @@ sys.path.insert(0, 'workflow/src')
 import pandas as pd
 
 from synthesizability.formula import ordered
-from synthesizability.samples import CATEGORY_NAME, load_targets
+from synthesizability.samples import load_targets
 
 OUT = Path('results/tables')
 REPORTED_MARK = {'yes': r'$^{*}$', 'composition': r'$^{\dagger}$', 'series': r'$^{\ddagger}$', 'no': ''}
+NOTE_MARK = {'Ti2Pt8Si': r'$^{\S}$'}   # explained at the end of the caption
 
 CAPTION = (
-    'Arc-melted targets grouped by XRD outcome category, ordered within a category by decreasing $P_{\\mathrm{disorder}}$. The outcome is from the best-characterized scan (after annealing where stated). List: candidate list the target came from (A, B or C; the lists are described in Methods). $\\Delta H_{\\mathrm{f}}-C(x)$: energy of the lowest entry at the target composition relative to the convex hull $C(x)$ of all other compositions~\\cite{Gautier2015} in OQMD, the Materials Project (MP) and Alexandria (PBE), in meV/atom; negative means predicted stable, blank means no entry. $P_{\\mathrm{disorder}}$: predicted probability of a chemically disordered structure~\\cite{Jakob2025}. A structure is on the hull if it is the lowest-energy structure in at least one database that places it below the hull. $^{*}$: structure previously reported at the target composition; $^{\\dagger}$: composition reported without a structure; $^{\\ddagger}$: predicted ordered member of a previously reported series whose known member has the same sites partly disordered.'
+    'Arc-melted targets grouped by XRD outcome category, ordered within a category by decreasing $P_{\\mathrm{disorder}}$. The outcome is from the best-characterized scan (after annealing where stated). List: candidate list the target came from (A, B or C; the lists are described in Methods). $\\Delta H_{\\mathrm{f}}-C(x)$: energy of the lowest entry at the target composition relative to the convex hull $C(x)$ of all other compositions~\\cite{Gautier2015} in OQMD, the Materials Project (MP) and Alexandria (PBE), in meV/atom; negative means predicted stable, blank means no entry. $P_{\\mathrm{disorder}}$: predicted probability of a chemically disordered structure~\\cite{Jakob2025}. A structure is on the hull if it is the lowest-energy structure in at least one database that places it below the hull. $^{*}$: structure previously reported at the target composition; $^{\\dagger}$: composition reported without a structure; $^{\\ddagger}$: predicted ordered member of a previously reported series whose known member has the same sites partly disordered; $^{\\S}$: multiphase by our criterion (Methods), but the third phase, about 25~wt\\%, may be the on-hull structure.'
 )
 PHASES_CAPTION = (
     'Main phases of the arc-melted targets of the outcome table of the main text, in the same order, with '
@@ -100,13 +102,13 @@ def hull(v):
 
 
 def formula_cell(r):
-    return r'\ch{' + ordered(r['formula']) + '}' + REPORTED_MARK[r['reported']]
+    return r'\ch{' + ordered(r['formula']) + '}' + REPORTED_MARK[r['reported']] + NOTE_MARK.get(ordered(r['formula']), '')
 
 
-def table(spec, header, caption, label, body, float_spec='!t', vspace='4pt', tabcolsep='5pt'):
+def table(spec, header, caption, label, body, float_spec='!t', vspace='4pt', tabcolsep='5pt', stretch='1.0'):
     return '\n'.join([rf'\begin{{table*}}[{float_spec}]', r'\centering', r'\footnotesize',
                       r'\caption{' + caption + '}', r'\label{' + label + '}', rf'\vspace{{{vspace}}}',
-                      rf'\setlength{{\tabcolsep}}{{{tabcolsep}}}', r'\renewcommand{\arraystretch}{1.0}',
+                      rf'\setlength{{\tabcolsep}}{{{tabcolsep}}}', rf'\renewcommand{{\arraystretch}}{{{stretch}}}',
                       rf'\begin{{tabular}}{{{spec}}}', r'\toprule', *header, r'\midrule', *body,
                       r'\bottomrule', r'\end{tabular}', r'\end{table*}']) + '\n'
 
@@ -122,11 +124,12 @@ def _tidy(text):
 def main():
     df = load_targets().merge(pd.read_csv('results/hull_energies.csv').drop(columns='formula'), on='sample_number')
     main_rows, phase_rows = [], []
-    for cat, sub in df.groupby('category', sort=True):
+    for _, sub in df.groupby('group_order', sort=True):
+        heading = sub['group'].iloc[0]
         if main_rows:
             main_rows.append(r'\midrule')
             phase_rows.append(r'\midrule')
-        main_rows.append(rf'\multicolumn{{8}}{{l}}{{\textbf{{{CATEGORY_NAME[cat]}}}}} \\')
+        main_rows.append(rf'\multicolumn{{8}}{{l}}{{\textbf{{{heading}}}}} \\')
         for _, r in sub.iterrows():
             main_rows.append(f"{r['row']} & {formula_cell(r)} & {r['list']} & {hull(r['oqmd_hull_meV'])} & "
                              f"{hull(r['mp_hull_meV'])} & {hull(r['alex_pbe_hull_meV'])} & "
@@ -137,7 +140,7 @@ def main():
         'rllrrrrl',
         [r' & & & \multicolumn{3}{c}{$\Delta H_{\mathrm{f}}-C(x)$ (meV/atom)} & & \\', r'\cmidrule(lr){4-6}',
          r'\# & Formula & List & OQMD & MP & Alex. & $P_{\mathrm{disorder}}$ & XRD outcome \\'],
-        CAPTION, 'tab:xrd_outcomes', main_rows, float_spec='!tp', vspace='2pt', tabcolsep='4pt')))
+        CAPTION, 'tab:xrd_outcomes', main_rows, float_spec='!tp', vspace='2pt', tabcolsep='4pt', stretch='0.88')))
     (OUT / 'sample_phases_table.tex').write_text(_tidy(table(
         'rll', [r'\# & Formula & Main phases (wt\%) \\'], PHASES_CAPTION, 'tab:xrd_phases', phase_rows)))
     print(f'{len(df)} targets -> {OUT}/sample_table.tex, sample_phases_table.tex')

@@ -1,6 +1,6 @@
 # LaRuC2
 
-Table 1 row 30, candidate list C. Discussed in the Supplement, Sec. S7, under LaRuC2.
+Table 1 row 31, candidate list C. Discussed in the Supplement, Sec. S8, under LaRuC2.
 
 Outcome: Ru and probably La(OH)3; on-hull structure absent
 

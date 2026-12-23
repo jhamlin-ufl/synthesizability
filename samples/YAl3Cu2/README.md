@@ -1,6 +1,6 @@
 # YAl3Cu2
 
-Table 1 row 2, candidate list C. Discussed in the Supplement, Sec. S7, under YAl3Cu2.
+Table 1 row 2, candidate list C. Discussed in the Supplement, Sec. S8, under YAl3Cu2.
 
 Outcome: Predicted Al/Cu order on the CaCu5 lattice (order parameter 0.7 after anneal); other phases not identified
 

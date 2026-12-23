@@ -1,6 +1,6 @@
 # GdSn6Co4
 
-Table 1 row 25, candidate list B. Discussed in the Supplement, Sec. S7, under GdSn6Co4.
+Table 1 row 26, candidate list B. Discussed in the Supplement, Sec. S8, under GdSn6Co4.
 
 Outcome: Multiphase, known compounds, GdCo6Sn6 majority; on-hull structure absent
 

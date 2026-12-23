@@ -10,9 +10,11 @@ Run from the repository root: python workflow/scripts/sample_readmes.py
 """
 import csv
 import json
+import re
 from pathlib import Path
 
-ROLE = {'FoR': 'main fit', 'C1': 'contrast', 'C2': 'contrast', 'C3': 'contrast', 'ascast': 'as-cast scan'}
+ROLE = {'FoR': 'main fit', 'C1': 'contrast', 'C2': 'contrast', 'C3': 'contrast', 'ascast': 'as-cast scan',
+        'FoR_ascast': 'best fit found to the as-cast scan', 'C1_ascast': 'contrast, as-cast scan'}
 REPORTED = {'yes': 'Structure previously reported at this composition.',
             'composition': 'Composition previously reported, without a structure.',
             'series': 'Ordered member of a reported series whose known member is partly disordered.',
@@ -27,6 +29,25 @@ EXTRA = {
     '0561_structure': 'converged main fit (U_iso held) for the Supplementary structure tables, with CIFs; uiso_heavy_summary.json is a refined-Pt-U_iso test',
     '0538_ascast_pnma': 'as-cast scan: Pnma YCoSi (known) + Y3Co2Si3 + YCo2Si2',
     '0538_ascast_pred_P4nmm': 'as-cast scan: predicted P4/nmm in place of Pnma, with the two minor phases',
+    '0494_annealed_mixed_TiSi': 'annealed scan: third phase with only Ti and Si mixed on their sites',
+    '0494_annealed_alt_Immm_Ti2SiPt8': 'annealed scan: Immm Ti2Pt8Si (Alexandria) in place of the third phase',
+    '0494_annealed_alt_D024_TiPt3': 'annealed scan: D0_24 TiPt3 in place of the third phase',
+    '0494_annealed_alt_Pmmn_TiPt3': 'annealed scan: Pmmn TiPt3 in place of the third phase',
+    '0494_annealed_alt_TiPt8': 'annealed scan: TiPt8 in place of the third phase',
+    '0494_annealed_alt_Pt3Si_Pt2Si': 'annealed scan: Pt3Si and Pt2Si in place of the third phase',
+    '0494_annealed_alt_Cmmm_SiPt5': 'annealed scan: Cmmm Pt5Si in place of the third phase',
+    '0494_annealed_alt_second_fcc': 'annealed scan: a second Ti-Pt fcc phase in place of the third phase',
+    '0494_annealed_alt_TiPt2': 'annealed scan: TiPt2-type phase in place of the third phase',
+    '0494_annealed_alt_all': 'annealed scan: five of the alternative phases together in place of the third phase',
+    '0514_annealed_ascast_phases': 'annealed scan: the phases of the as-cast fit',
+    '0514_annealed_pred_alone': 'annealed scan: predicted I4mm structure alone',
+    '0514_annealed_ascast_phases_plus_pred': 'annealed scan: the phases of the as-cast fit and the predicted structure',
+    '0553_annealed_main': 'annealed scan: Fe(2-x)Ge + GdFe0.37Ge2 + GdFe2Ge2 + Gd0.5Fe3Ge3 + Gd2O3',
+    '0554_annealed_main': 'annealed scan: Gd0.5Fe3Ge3 + GdFe0.37Ge2 + GdFe2Ge2 + Gd2O3 + Fe(2-x)Ge',
+    '0553_annealed_plus_pred': 'annealed scan: the same phases and the predicted I4mm structure',
+    '0554_annealed_plus_pred': 'annealed scan: the same phases and the predicted C2/c structure',
+    '0613_annealed_best': 'annealed scan of the remake 0613: fcc Cu + disordered hcp phase + B2 phase (best fit found; not all phases identified)',
+    '0613_annealed_best_plus_pred': 'annealed scan of the remake 0613: the same phases and the predicted structure',
 }
 DATABASES = ['oqmd_v1.7', 'mp', 'alexandria_pbe_2025.07.02', 'alexandria_pbesol_optimade']
 SEARCH = ['oqmd_ternary_phases', 'mp_ternary_phases', 'alexandria_pbe_ternary_phases', 'cod']
@@ -50,6 +71,15 @@ def rwp(fit_dir):
 def extra_label(name):
     if name in EXTRA:
         return EXTRA[name]
+    m = re.match(r'0492_annealed_plus_pred_a([\d.]+)_c([\d.]+)$', name)
+    if m:
+        return f'annealed scan: main fit plus the predicted structure, started from {m[1]} x a and {m[2]} x c of the computed cell'
+    m = re.match(r'0494_annealed_start([\d.]+)$', name)
+    if m:
+        return f'annealed scan: main fit with the third phase started from {m[1]} x the computed cell'
+    m = re.match(r'(\w+)_start([\d.]+)$', name)
+    if m:
+        return f'{EXTRA[m[1]]}, started from {m[2]} x the computed cell'
     return ''
 
 
@@ -58,7 +88,7 @@ def readme(t, out, buttons, scans, fits, system, oqmd_id, p_dis, flags):
     up = '../../'
     lines = [f'# {f}', '',
              f"Table 1 row {t['table_row']}, candidate list {t['list']}. "
-             f"Discussed in the Supplement, Sec. S7, under {f}.", '',
+             f"Discussed in the Supplement, Sec. S8, under {f}.", '',
              f"Outcome: {out['outcome'].replace(' | ', ' ')}", '',
              f"Category: {t['category_name']} ({t['confidence']})"
              + (f"; category {t['alt_category']} not excluded." if t['alt_category'] else '.')

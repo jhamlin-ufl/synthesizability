@@ -1,6 +1,6 @@
 # LaNiSi3
 
-Table 1 row 24, candidate list C. Discussed in the Supplement, Sec. S7, under LaNiSi3.
+Table 1 row 25, candidate list C. Discussed in the Supplement, Sec. S8, under LaNiSi3.
 
 Outcome: Multiphase, known compounds; on-hull structure absent
 
@@ -14,7 +14,7 @@ Each folder in `buttons/` holds the synthesis record (`SYNTHESIS`, `SYNTHESIS.tx
 
 | Button | Role | Mass loss (%) | Scans |
 |---|---|---|---|
-| 0514 | target | 2.2 | `0514_HM_LaNiSi3_circular.txt` (Siemens D500, as cast) |
+| 0514 | target | 2.2 | `0514_HM_LaNiSi3_annealed_ZB.txt` (Siemens D500, annealed 1000 C 1 week); `0514_HM_LaNiSi3_circular.txt` (Siemens D500, as cast) |
 
 Scan used: `buttons/0514/0514_HM_LaNiSi3_circular.txt` (Siemens D500, powder, PMMA slide (inferred), as cast).
 
@@ -26,6 +26,10 @@ Each folder in `fits/` is one GSAS-II refinement: `fit.txt` (observed and calcul
 |---|---|---|---|
 | `0514_FoR` | main fit | La3Ni3Si7 + LaNiSi2 + Si + LaNi6Si6 (Pani 2014 isotype model) | 10.64 |
 | `0514_pred_alone` | contrast | predicted LaNiSi3 alone | 41.27 |
+| `0514_annealed_ascast_phases` | quoted in the Supplement text, not plotted | annealed scan: the phases of the as-cast fit | 51.43 |
+| `0514_annealed_ascast_phases_plus_pred` | quoted in the Supplement text, not plotted | annealed scan: the phases of the as-cast fit and the predicted structure | 52.69 |
+| `0514_annealed_ascast_phases_plus_pred_start0.990` | quoted in the Supplement text, not plotted | annealed scan: the phases of the as-cast fit and the predicted structure, started from 0.990 x the computed cell | 53.34 |
+| `0514_annealed_pred_alone` | quoted in the Supplement text, not plotted | annealed scan: predicted I4mm structure alone | 56.24 |
 
 ## Database entries
 

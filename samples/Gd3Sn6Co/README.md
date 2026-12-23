@@ -1,6 +1,6 @@
 # Gd3Sn6Co
 
-Table 1 row 18, candidate list B. Discussed in the Supplement, Sec. S7, under Gd3Sn6Co.
+Table 1 row 15, candidate list B. Discussed in the Supplement, Sec. S8, under Gd3Sn6Co.
 
 Outcome: Known CeNiSi2-type GdCo_xSn2; Co ordering of the on-hull structure absent
 

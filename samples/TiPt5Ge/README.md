@@ -1,6 +1,6 @@
 # TiPt5Ge
 
-Table 1 row 22, candidate list B. Discussed in the Supplement, Sec. S7, under TiPt5Ge.
+Table 1 row 23, candidate list B. Discussed in the Supplement, Sec. S8, under TiPt5Ge.
 
 Outcome: Pt + Fe2P-type Pt2Ge; on-hull structure absent
 

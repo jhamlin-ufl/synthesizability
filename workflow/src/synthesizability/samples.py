@@ -10,9 +10,10 @@ Joins, on the sample number:
   databases/snapshot/targets.csv       formula and the OQMD entry the target was selected from
   computed/p_disorder.csv      P_disorder
 
-Rows come out in table order (category, then decreasing P_disorder) with ``row``
+Rows come out in table order (group, then decreasing P_disorder) with ``row``
 (the printed number, checked against table_row), ``alt`` (alternative category
-or <NA>) and ``split``.
+or <NA>), ``split`` and ``group`` (the heading the row is printed under: the category name,
+except that the one_or_three targets follow category 3 under a heading of their own).
 """
 from __future__ import annotations
 
@@ -36,6 +37,9 @@ CATEGORY_NAME = {
     6: 'On-hull structure did not form but structure(s) unresolved',
 }
 
+# category 3 targets for which category 1 cannot be excluded (one_or_three)
+INDISTINGUISHABLE = 'On-hull structure or disordered parent (not distinguishable by XRD)'
+
 
 def load_targets() -> pd.DataFrame:
     s = pd.read_csv(SAMPLES, dtype={'alt_category': 'Int64'})
@@ -55,7 +59,11 @@ def load_targets() -> pd.DataFrame:
         raise ValueError('one_or_three rows must be category 3')
     df['alt'] = df['alt_category'].mask(one_or_three, 1)
     df['split'] = df['alt'].notna()
-    df = df.sort_values(['category', 'disorder_probability', 'sample_number'],
+    df['group'] = df['category'].map(CATEGORY_NAME).mask(one_or_three, INDISTINGUISHABLE)
+    if not df['group'].equals(df['category_name']):
+        raise ValueError('category_name in paper_samples.csv does not match category and one_or_three')
+    df['group_order'] = df['category'] + 0.5 * one_or_three
+    df = df.sort_values(['group_order', 'disorder_probability', 'sample_number'],
                         ascending=[True, False, True]).reset_index(drop=True)
     df['row'] = range(1, len(df) + 1)
     if not df['row'].equals(df['table_row']):

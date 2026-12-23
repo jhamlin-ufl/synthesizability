@@ -1,6 +1,6 @@
 # YCoSi3
 
-Table 1 row 8, candidate list C. Discussed in the Supplement, Sec. S7, under YCoSi3.
+Table 1 row 8, candidate list C. Discussed in the Supplement, Sec. S8, under YCoSi3.
 
 Outcome: Cmmm polymorph (+8 meV/atom), nearly single phase after anneal; on-hull I4mm structure absent
 

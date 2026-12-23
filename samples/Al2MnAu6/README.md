@@ -1,10 +1,10 @@
 # Al2MnAu6
 
-Table 1 row 15, candidate list B. Discussed in the Supplement, Sec. S7, under Al2MnAu6.
+Table 1 row 18, candidate list B. Discussed in the Supplement, Sec. S8, under Al2MnAu6.
 
 Outcome: C11b Au2(Al,Mn), partial Au order; Mn/Al order undetermined
 
-Category: Disordered parent of on-hull structure (probable). Not previously reported.
+Category: On-hull structure or disordered parent (not distinguishable by XRD) (probable). Not previously reported.
 
 P_disorder = 0.62. Database structures below the hull that are dynamically stable (MatterSim): 0 of 1.
 

@@ -1,6 +1,6 @@
 # ScCrC2
 
-Table 1 row 6, candidate list C. Discussed in the Supplement, Sec. S7, under ScCrC2.
+Table 1 row 6, candidate list C. Discussed in the Supplement, Sec. S8, under ScCrC2.
 
 Outcome: On-hull P6_3/mmc ScCrC2, nearly single phase (about 95 wt%); previously known
 

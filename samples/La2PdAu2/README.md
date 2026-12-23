@@ -1,6 +1,6 @@
 # La2PdAu2
 
-Table 1 row 32, candidate list A. Discussed in the Supplement, Sec. S7, under La2PdAu2.
+Table 1 row 33, candidate list A. Discussed in the Supplement, Sec. S8, under La2PdAu2.
 
 Outcome: Not the on-hull structure; multiphase, no phase identified
 

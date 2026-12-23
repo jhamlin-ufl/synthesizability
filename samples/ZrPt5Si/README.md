@@ -1,6 +1,6 @@
 # ZrPt5Si
 
-Table 1 row 1, candidate list B. Discussed in the Supplement, Sec. S7, under ZrPt5Si.
+Table 1 row 1, candidate list B. Discussed in the Supplement, Sec. S8, under ZrPt5Si.
 
 Outcome: On-hull ZrPt5Si, 97 wt% after anneal (likely ZrPt3, 3 wt%); new compound
 

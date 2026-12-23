@@ -1,6 +1,6 @@
 # Hf2MoIr
 
-Table 1 row 10, candidate list A. Discussed in the Supplement, Sec. S7, under Hf2MoIr.
+Table 1 row 9, candidate list A. Discussed in the Supplement, Sec. S8, under Hf2MoIr.
 
 Outcome: bcc Hf-Mo-Ir after anneal, partial Hf order; Mo/Ir order absent; Ti2Ni-type Hf2Ir 11 wt%
 

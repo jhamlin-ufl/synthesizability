@@ -1,6 +1,6 @@
 # ScPd2Cu
 
-Table 1 row 20, candidate list A. Discussed in the Supplement, Sec. S7, under ScPd2Cu.
+Table 1 row 20, candidate list A. Discussed in the Supplement, Sec. S8, under ScPd2Cu.
 
 Outcome: fcc-derived Sc(Cu,Pd)3-type plus hexagonal phase; compositions undetermined
 

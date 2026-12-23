@@ -1,6 +1,6 @@
 # Sc2PdCu
 
-Table 1 row 12, candidate list A. Discussed in the Supplement, Sec. S7, under Sc2PdCu.
+Table 1 row 10, candidate list A. Discussed in the Supplement, Sec. S8, under Sc2PdCu.
 
 Outcome: B2 Sc(Cu,Pd), Sc ordered; Heusler Cu/Pd order absent
 

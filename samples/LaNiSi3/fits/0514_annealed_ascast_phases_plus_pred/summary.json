@@ -1,0 +1,480 @@
+{
+ "record": {
+  "zero": 0.0016289631099786184,
+  "instprm": "siemens_d500.instprm",
+  "inst": {
+   "U": 42.21095415256811,
+   "V": -69.01458409515877,
+   "W": 47.28319040828642,
+   "X": 1.8404298430779114,
+   "Y": -1.3837330897913103
+  },
+  "mix": [
+   1.0,
+   1.0
+  ],
+  "main": "La3Ni3Si7_cod_1537123",
+  "space": "samples/LaNiSi3/fits/0514_annealed_ascast_phases_plus_pred/start",
+  "md_axis": null,
+  "partner_occ": null,
+  "S": null,
+  "two_mu_t": 1.799754878959392,
+  "scan": "0514_HM_LaNiSi3_annealed_ZB.txt",
+  "occ": "pred",
+  "md": false,
+  "uiso_held": null,
+  "uiso_max": 0.04,
+  "partners": [
+   "LaSi2Ni_alex_agm002186352",
+   "Si_cod_2102763",
+   "LaNi6Si6_P4nbm_Pani2014",
+   "LaSi3Ni_pred_OQMD-1364676"
+  ],
+  "partner_scales": [],
+  "wR": 52.69171262977819,
+  "gof": 11.612011583181198,
+  "x_al": null,
+  "lines": {},
+  "state": {
+   "wt": [
+    0.887,
+    0.0,
+    0.1042,
+    0.001,
+    0.0078
+   ],
+   "cells": [
+    {
+     "length_a": 4.1257,
+     "length_b": 26.167,
+     "length_c": 4.2186
+    },
+    {
+     "length_a": 4.23144,
+     "length_b": 16.65613,
+     "length_c": 4.1049
+    },
+    {
+     "length_a": 5.42712,
+     "length_b": 5.42712,
+     "length_c": 5.42712
+    },
+    {
+     "length_a": 7.83,
+     "length_b": 7.83,
+     "length_c": 11.2377
+    },
+    {
+     "length_a": 4.23557,
+     "length_b": 4.23557,
+     "length_c": 9.46947
+    }
+   ],
+   "shift": 0.0,
+   "size": 1.0,
+   "mustrain": 20242.623292978515,
+   "md": null,
+   "atoms": {
+    "Si2": {
+     "occ": 1.0,
+     "uiso": 0.0
+    },
+    "La1": {
+     "occ": 1.0,
+     "uiso": 0.0
+    },
+    "Si1": {
+     "occ": 1.0,
+     "uiso": 0.0
+    },
+    "La2": {
+     "occ": 1.0,
+     "uiso": 0.0
+    },
+    "Si4": {
+     "occ": 0.495,
+     "uiso": 0.0
+    },
+    "Ni2": {
+     "occ": 0.505,
+     "uiso": 0.0
+    },
+    "Ni1": {
+     "occ": 1.0,
+     "uiso": 0.0
+    },
+    "Si3": {
+     "occ": 1.0,
+     "uiso": 0.0
+    }
+   },
+   "cell_ok": true
+  }
+ },
+ "limits": [
+  10.0,
+  149.98
+ ],
+ "stages": [
+  {
+   "stage": "scale + background (8 Chebyshev)",
+   "wR": 56.147,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.2623,
+     0.1686,
+     0.0373,
+     0.4382,
+     0.0936
+    ],
+    "cells": [
+     {
+      "length_a": 4.1257,
+      "length_b": 26.167,
+      "length_c": 4.2186
+     },
+     {
+      "length_a": 4.23144,
+      "length_b": 16.65613,
+      "length_c": 4.1049
+     },
+     {
+      "length_a": 5.42712,
+      "length_b": 5.42712,
+      "length_c": 5.42712
+     },
+     {
+      "length_a": 7.83,
+      "length_b": 7.83,
+      "length_c": 11.2377
+     },
+     {
+      "length_a": 4.23557,
+      "length_b": 4.23557,
+      "length_c": 9.46947
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Si2": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "La1": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "Si1": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "La2": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "Si4": {
+      "occ": 0.495,
+      "uiso": 0.0
+     },
+     "Ni2": {
+      "occ": 0.505,
+      "uiso": 0.0
+     },
+     "Ni1": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "Si3": {
+      "occ": 1.0,
+      "uiso": 0.0
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "partner phase fractions",
+   "wR": 56.256,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.3842,
+     0.0,
+     0.6158,
+     0.0,
+     0.0
+    ],
+    "cells": [
+     {
+      "length_a": 4.1257,
+      "length_b": 26.167,
+      "length_c": 4.2186
+     },
+     {
+      "length_a": 4.23144,
+      "length_b": 16.65613,
+      "length_c": 4.1049
+     },
+     {
+      "length_a": 5.42712,
+      "length_b": 5.42712,
+      "length_c": 5.42712
+     },
+     {
+      "length_a": 7.83,
+      "length_b": 7.83,
+      "length_c": 11.2377
+     },
+     {
+      "length_a": 4.23557,
+      "length_b": 4.23557,
+      "length_c": 9.46947
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 1000.0,
+    "md": null,
+    "atoms": {
+     "Si2": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "La1": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "Si1": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "La2": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "Si4": {
+      "occ": 0.495,
+      "uiso": 0.0
+     },
+     "Ni2": {
+      "occ": 0.505,
+      "uiso": 0.0
+     },
+     "Ni1": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "Si3": {
+      "occ": 1.0,
+      "uiso": 0.0
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "main cell + displacement (Shift/Zero)",
+   "wR": null,
+   "kept": false,
+   "note": "diverged (wR = 100.0)"
+  },
+  {
+   "stage": "Si_cod_2102763 cell",
+   "wR": null,
+   "kept": false,
+   "note": "diverged (wR = 100.0)"
+  },
+  {
+   "stage": "main isotropic microstrain",
+   "wR": 49.902,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cells": [
+     {
+      "length_a": 4.1257,
+      "length_b": 26.167,
+      "length_c": 4.2186
+     },
+     {
+      "length_a": 4.23144,
+      "length_b": 16.65613,
+      "length_c": 4.1049
+     },
+     {
+      "length_a": 5.42712,
+      "length_b": 5.42712,
+      "length_c": 5.42712
+     },
+     {
+      "length_a": 7.83,
+      "length_b": 7.83,
+      "length_c": 11.2377
+     },
+     {
+      "length_a": 4.23557,
+      "length_b": 4.23557,
+      "length_c": 9.46947
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 16977.022898016363,
+    "md": null,
+    "atoms": {
+     "Si2": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "La1": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "Si1": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "La2": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "Si4": {
+      "occ": 0.495,
+      "uiso": 0.0
+     },
+     "Ni2": {
+      "occ": 0.505,
+      "uiso": 0.0
+     },
+     "Ni1": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "Si3": {
+      "occ": 1.0,
+      "uiso": 0.0
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "main isotropic size",
+   "wR": null,
+   "kept": false,
+   "note": "diverged (wR = 100.0)"
+  },
+  {
+   "stage": "thin-layer correction (SurfRoughB = 2 mu t)",
+   "wR": 52.692,
+   "kept": true,
+   "note": "",
+   "state": {
+    "wt": [
+     0.887,
+     0.0,
+     0.1042,
+     0.001,
+     0.0078
+    ],
+    "cells": [
+     {
+      "length_a": 4.1257,
+      "length_b": 26.167,
+      "length_c": 4.2186
+     },
+     {
+      "length_a": 4.23144,
+      "length_b": 16.65613,
+      "length_c": 4.1049
+     },
+     {
+      "length_a": 5.42712,
+      "length_b": 5.42712,
+      "length_c": 5.42712
+     },
+     {
+      "length_a": 7.83,
+      "length_b": 7.83,
+      "length_c": 11.2377
+     },
+     {
+      "length_a": 4.23557,
+      "length_b": 4.23557,
+      "length_c": 9.46947
+     }
+    ],
+    "shift": 0.0,
+    "size": 1.0,
+    "mustrain": 20242.623292978515,
+    "md": null,
+    "atoms": {
+     "Si2": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "La1": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "Si1": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "La2": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "Si4": {
+      "occ": 0.495,
+      "uiso": 0.0
+     },
+     "Ni2": {
+      "occ": 0.505,
+      "uiso": 0.0
+     },
+     "Ni1": {
+      "occ": 1.0,
+      "uiso": 0.0
+     },
+     "Si3": {
+      "occ": 1.0,
+      "uiso": 0.0
+     }
+    },
+    "cell_ok": true
+   }
+  },
+  {
+   "stage": "one Uiso, main phase",
+   "wR": null,
+   "kept": false,
+   "note": "diverged (wR = 100.0)"
+  },
+  {
+   "stage": "background 12 Chebyshev",
+   "wR": null,
+   "kept": false,
+   "note": "diverged (wR = 100.0)"
+  },
+  {
+   "stage": "final cycle, all kept parameters",
+   "wR": null,
+   "kept": false,
+   "note": "diverged (wR = 100.0)"
+  }
+ ]
+}

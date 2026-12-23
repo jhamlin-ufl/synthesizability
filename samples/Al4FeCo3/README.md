@@ -1,10 +1,10 @@
 # Al4FeCo3
 
-Table 1 row 11, candidate list B. Discussed in the Supplement, Sec. S7, under Al4FeCo3.
+Table 1 row 17, candidate list B. Discussed in the Supplement, Sec. S8, under Al4FeCo3.
 
 Outcome: B2 Al(Fe,Co), Al ordered (eta 0.9); Fe/Co order undetermined
 
-Category: Disordered parent of on-hull structure (firm). Not previously reported.
+Category: On-hull structure or disordered parent (not distinguishable by XRD) (firm). Not previously reported.
 
 P_disorder = 0.89. Database structures below the hull that are dynamically stable (MatterSim): 3 of 3.
 

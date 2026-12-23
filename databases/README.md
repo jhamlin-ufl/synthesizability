@@ -6,7 +6,7 @@ analysis runs offline from these copies. Files are named by chemical system, for
 `Cu-Pd-Sc.json` (elements in alphabetical order). One system serves every target in it: Cu-Pd-Sc
 serves ScPdCu4, ScPd2Cu, Sc2PdCu and Sc3Pd2Cu.
 
-## `snapshot/`: hull energies, Table S2 and the phonon screen
+## `snapshot/`: hull energies, Table S5 and the phonon screen
 
 | Path | Source | Retrieved |
 |---|---|---|

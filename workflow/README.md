@@ -15,7 +15,7 @@ uv run snakemake -c1 sample_readmes # rewrite samples/<formula>/README.md
 |---|---|---|
 | Table 1 (`results/tables/sample_table.tex`, `sample_phases_table.tex`) | `table_samples` | `scripts/table_samples.py` |
 | Table S1 (`buttons_table.tex`) | `table_buttons` | `scripts/table_buttons.py` |
-| Table S2 (`database_table.tex`) | `table_databases` | `scripts/table_databases.py` |
+| Table S5 (`database_table.tex`) | `table_databases` | `scripts/table_databases.py` |
 | Fig. 1 (`results/figures/xrd_representative.pdf`) | `fig_xrd_representative` | `scripts/fig_xrd_representative.py` |
 | Fig. 2 (`results/figures/disorder_vs_stability.pdf`) | `fig_disorder_vs_stability` | `scripts/fig_disorder_vs_stability.py` |
 | Supplement fit figures (`results/supplement/`) | `si_figures` | `scripts/fig_si_fits.py` |

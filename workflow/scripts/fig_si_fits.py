@@ -4,6 +4,7 @@
   in:  tables/si_fits.csv (one row per fit; columns in tables/README.md),
        tables/paper_samples.csv, samples/<formula>/fits/<button>_<fit>/, CIFs in the `sticks` column
   out: results/supplement/fig_S_<row>_<formula>.pdf, one per Table 1 row with a deposited fit;
+       fig_S_<row>_<formula>_ascast.pdf, the as-cast scan where the main fit is of the annealed one;
        results/supplement/fig_S_ascast_annealed.pdf (annealed main fit above the as-cast fit)
 
 Panels: (a) main fit: observed minus background (crosses), fit (red), difference (blue), one
@@ -55,7 +56,10 @@ MAX_ZOOMS = 8
 plt.rcParams.update({'font.size': FONTSIZE, 'pdf.fonttype': 42, 'axes.linewidth': 0.6})
 
 # Display names that the key would get wrong (database polymorphs filed under a prediction tag).
-DISPLAY = {'YCoSi3_pred_OQMD-1799027': r'$\mathrm{YCoSi_{3}}$ Cmmm (SmNiGe$_3$-type)',
+DISPLAY = {'TiSiPt5_0493annealed_conv': r'$\mathrm{TiPt_{5}Si}$-type',
+           'TiPt3_L12_S073_cod_1539263': r'$\mathrm{TiPt_{3}}$ L1$_2$',
+           'Ti2SiPt8_pred_OQMD-2149228': r'predicted $\mathrm{Ti_{2}Pt_{8}Si}$ structure',
+           'YCoSi3_pred_OQMD-1799027': r'$\mathrm{YCoSi_{3}}$ Cmmm (SmNiGe$_3$-type)',
            'Y(CoSi)2_mp_mp-5129': r'$\mathrm{YCo_{2}Si_{2}}$',
            'LaOH3_cod_4031381': r'La(OH)$_3$',
            'ScCuPd2_pred_ALEX-agm078275705': r'$\mathrm{ScPd_{2}Cu}$ ordered P4/mmm (Alexandria, above hull)'}
@@ -224,10 +228,12 @@ NO_FRACTIONS = {'YAl3Cu2', 'ScPdCu4', 'La5Al3Co2', 'Pd6Cu5Ge'}
 # Rows where the point is only that the prediction did not form: panel (b) overlays the measured
 # net pattern, the best fit and the pattern of the predicted structure refined alone; panel (c) shows the two
 # difference curves on one scale. No zoom windows.
-OVERLAY_FORMULAS = {'PtNiGe2', 'ScPdCu4', 'La5Al3Co2', 'TiPt5Ge', 'Ti2Pt8Si', 'LaNiSi3', 'GdSn6Co4', 'NbNi2B2',
+OVERLAY_FORMULAS = {'PtNiGe2', 'ScPdCu4', 'La5Al3Co2', 'TiPt5Ge', 'LaNiSi3', 'GdSn6Co4', 'NbNi2B2',
                     'GdFeGe2', 'Gd2Fe3Ge5', 'GdFeGe3', 'LaRuC2', 'Pd6Cu5Ge', 'La2PdAu2', 'Ti2Pt8Ge'}
 # Rows without a satisfactory description of the pattern: only the measured pattern and the predicted pattern.
-PREDONLY_FORMULAS = {'ScPdCu4', 'Pd6Cu5Ge', 'La2PdAu2', 'Ti2Pt8Ge'}
+PREDONLY_FORMULAS = {'ScPdCu4', 'Pd6Cu5Ge', 'La2PdAu2'}
+# Targets whose as-cast scan has a figure of its own (roles FoR_ascast, C1_ascast) -> how that figure is drawn.
+ASCAST_STYLE = {'Ti2Pt8Ge': 'predonly', 'Ti2Pt8Si': 'overlay'}
 # zoom insets for prediction-only rows: (lo, hi, deciding line of the predicted structure)
 INSET = {}
 # prediction-only rows drawn as a computed pattern (fixed narrow lines, no background) stacked above the measured counts
@@ -548,7 +554,7 @@ def stacked_predonly_figure(row, head, alt, sample):
     return out
 
 
-def predonly_figure(row, head, alt, sample):
+def predonly_figure(row, head, alt, sample, suffix=''):
     """Measured counts and the predicted pattern, scaled to the strongest line, on a smooth background; no fit."""
     f, g = head['fit'], alt['fit']
     fig, ax = plt.subplots(figsize=(FIGSIZE[0], FIGSIZE[1] * 0.62))
@@ -576,13 +582,13 @@ def predonly_figure(row, head, alt, sample):
     ax.set_xlabel(r'2$\theta$ (deg)')
     ax.set_title(mathtext(sample['formula']), loc='left', fontsize=FONTSIZE + 1)
     ax.tick_params(length=2.5, width=0.5, labelsize=SMALL)
-    out = OUT_DIR / f'fig_S_{row:02d}_{sample["formula"]}.pdf'
+    out = OUT_DIR / f'fig_S_{row:02d}_{sample["formula"]}{suffix}.pdf'
     fig.savefig(out)
     plt.close(fig)
     return out
 
 
-def overlay_figure(row, head, alt, sample):
+def overlay_figure(row, head, alt, sample, suffix=''):
     """One panel: best fit with its difference curve, and the predicted pattern (scaled) overlaid."""
     f, g = head['fit'], alt['fit']
     # simulated from the predicted CIF (a failed refinement of a structure that is not there is no guide to its pattern)
@@ -598,7 +604,7 @@ def overlay_figure(row, head, alt, sample):
     cat = f'{sample["category"]}' + (f'/{int(sample["alt_category"])}' if pd.notna(sample['alt_category']) else '')
     ax.set_title(mathtext(sample['formula']), loc='left', fontsize=FONTSIZE + 1)
     ax.tick_params(length=2.5, width=0.5, labelsize=SMALL)
-    out = OUT_DIR / f'fig_S_{row:02d}_{sample["formula"]}.pdf'
+    out = OUT_DIR / f'fig_S_{row:02d}_{sample["formula"]}{suffix}.pdf'
     fig.savefig(out)
     plt.close(fig)
     return out
@@ -671,7 +677,7 @@ def main():
     args = ap.parse_args()
     fits = pd.read_csv(FITS_CSV, dtype={'sample': str}, keep_default_na=False)
     samples = pd.read_csv(SAMPLES_CSV, dtype={'alt_category': 'Int64'}).set_index('table_row')
-    bad = fits[~fits['role'].isin(ROLES + ['ascast', 'pending'])]
+    bad = fits[~fits['role'].isin(ROLES + ['ascast', 'pending', 'FoR_ascast', 'C1_ascast'])]
     if not bad.empty:
         raise ValueError(f'unknown roles: {sorted(set(bad["role"]))}')
     OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -683,6 +689,11 @@ def main():
             continue
         out = make_figure(int(row), group, samples.loc[row])
         print(f'{out}  ' + '  '.join(f'{r.role} {r.fit_dir or r.sticks}' for r in group.itertuples()))
+        old = fits[(fits['table_row'] == row) & fits['role'].isin(['FoR_ascast', 'C1_ascast'])]
+        if not old.empty:
+            head, alt = load_models(old.sort_values('role', ascending=False))
+            draw = {'predonly': predonly_figure, 'overlay': overlay_figure}[ASCAST_STYLE[samples.loc[row, 'formula']]]
+            print(draw(int(row), head, alt, samples.loc[row], suffix='_ascast'))
     if not args.rows:
         print(ascast_figure(fits, samples))
 

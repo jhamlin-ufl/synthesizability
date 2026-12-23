@@ -1,6 +1,6 @@
 # ScPd2Au
 
-Table 1 row 19, candidate list A. Discussed in the Supplement, Sec. S7, under ScPd2Au.
+Table 1 row 19, candidate list A. Discussed in the Supplement, Sec. S8, under ScPd2Au.
 
 Outcome: Hexagonal Sc(Pd,Au)3 majority; fcc-stacked Sc(Pd,Au)3 minority is the on-hull structure or its L1_2 parent
 

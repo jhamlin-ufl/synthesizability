@@ -1,6 +1,6 @@
 # GdFeGe2
 
-Table 1 row 27, candidate list B. Discussed in the Supplement, Sec. S7, under GdFeGe2.
+Table 1 row 28, candidate list B. Discussed in the Supplement, Sec. S8, under GdFeGe2.
 
 Outcome: Two known phases; on-hull structure absent
 
