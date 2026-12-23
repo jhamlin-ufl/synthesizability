@@ -59,6 +59,7 @@ from synthesizability.xrd_figure import (
     CM, COLOR_SOLUTION, FIG_W_CM, FWHM, XLABEL, YLABEL,
     _mathtext_space_group, find_oqmd_cif, panel_letter, space_group_symbol,
 )
+from synthesizability.samples import CATEGORY_NAME
 from synthesizability.xrd_simulator import peak_list, simulate_pattern
 from xrd_panel_helpers import (                                   # noqa: E402
     COLOR_FIT, COLOR_TICK_OTHER, REPORTED_MARK, load_fit, lookup_fit_stats, parse_phases,
@@ -74,10 +75,6 @@ def load_samples():
         for num in {int(r['sample']), int(r['record_sample'])}:
             rows.append(dict(r, sample_number=num))
     return pd.DataFrame(rows).drop_duplicates('sample_number').set_index('sample_number', drop=False)
-
-
-CATEGORY_NAME = dict(pd.read_csv('tables/paper_samples.csv')[['category', 'category_name']]
-                     .drop_duplicates().itertuples(index=False, name=None))
 
 
 # ---------------------------------------------------------------------------
